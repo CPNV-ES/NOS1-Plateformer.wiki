@@ -1,7 +1,7 @@
 # Jeu de base
 Nous avons décidé d’utiliser un jeu de plateforme déjà existant dans Unity afin de pouvoir y ajouter plusieurs fonctionnalités, notamment la gestion d’une base de données.  
 
-<img width="210" height="177" alt="image" src="https://github.com/user-attachments/assets/7a5b66d2-4eb0-494b-991e-5ff4bc1ee93e" />  
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/7a5b66d2-4eb0-494b-991e-5ff4bc1ee93e" />  
 
 Le plateformer de base est déjà très complet : il comprend un niveau existant, un système de gemmes, un système d’ennemis, ainsi que la gestion du joueur (déplacements, sauts, élimination des ennemis, récupération des gemmes, etc.), ainsi qu’un système de mort du personnage (contact avec un ennemi ou chute dans le vide). 
  
@@ -12,7 +12,10 @@ Le personnage peut se déplacer avec A ou ← pour aller à gauche, D ou → pou
 
 # Améliorations réalisées par notre équipe
 
-* Ajout d’un menu de démarrage permettant de récupérer le nom du joueur pour l’enregistrement dans la base de données.
+* Ajout d’un menu de démarrage permettant de récupérer le nom du joueur pour l’enregistrement dans la base de données.  
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/6610d7ca-6b38-43fe-9308-c2863a4707a2" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/1542d0e4-7605-4735-8bed-045ce4e48111" />
+
 * Mise en place d’un système de score.
 * Intégration d’une base de données Redis afin de sauvegarder les scores des joueurs à la fin d’un niveau.
 
