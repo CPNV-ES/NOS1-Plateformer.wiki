@@ -23,6 +23,7 @@ Le personnage peut se déplacer avec A ou ← pour aller à gauche, D ou → pou
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/37dd0855-608b-4aa2-af22-d4f86dc9e8b7" />
 
 * Intégration d’une base de données Redis afin de sauvegarder les scores des joueurs à la fin d’un niveau.
+http://localhost:7379/GET/stats:Nomdujoueur
 
 ## Reste à faire
 
