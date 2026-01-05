@@ -22,10 +22,22 @@ Le personnage peut se déplacer avec A ou ← pour aller à gauche, D ou → pou
 * Mise en place d’un système de score.
 <img width="200" height="100" alt="image" src="https://github.com/user-attachments/assets/37dd0855-608b-4aa2-af22-d4f86dc9e8b7" />
 
-* Intégration d’une base de données Redis afin de sauvegarder les scores des joueurs à la fin d’un niveau.
+* Intégration d’une base de données Redis afin de sauvegarder les scores des joueurs à la fin d’un niveau.  
 http://localhost:7379/GET/stats:Nomdujoueur
+
+* Mise en place d’un leaderboard des scores  
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/c401d57e-c54c-40ce-a7f0-4f335d75cf16" />  
+
+Pour consulter les scores :  
+http://localhost:7379/ZRANGE/leaderboard/0/-1/WITHSCORES
+
+Pour ajouter manuellement un score à des fins de test :  
+http://localhost:7379/ZADD/leaderboard/"score"/"nom"
+
+
 
 ## Reste à faire
 
 * Ajout d’un chronomètre pour le niveau.
-* Mise en place d’un leaderboard des scores.
+
+
