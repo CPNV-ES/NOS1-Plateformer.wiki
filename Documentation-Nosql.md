@@ -17,6 +17,8 @@ Le personnage peut se déplacer avec A ou ← pour aller à gauche, D ou → pou
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/1542d0e4-7605-4735-8bed-045ce4e48111" />
 
 * Mise en place d’un système de score.
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/37dd0855-608b-4aa2-af22-d4f86dc9e8b7" />
+
 * Intégration d’une base de données Redis afin de sauvegarder les scores des joueurs à la fin d’un niveau.
 
 ## Reste à faire
