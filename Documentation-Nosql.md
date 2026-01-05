@@ -3,7 +3,10 @@ Nous avons décidé d’utiliser un jeu de plateforme déjà existant dans Unity
 
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/7a5b66d2-4eb0-494b-991e-5ff4bc1ee93e" />  
 
-Le plateformer de base est déjà très complet : il comprend un niveau existant, un système de gemmes, un système d’ennemis, ainsi que la gestion du joueur (déplacements, sauts, élimination des ennemis, récupération des gemmes, etc.), ainsi qu’un système de mort du personnage (contact avec un ennemi ou chute dans le vide). 
+Le plateformer de base est déjà très complet : il comprend un niveau existant, un système de gemmes, un système d’ennemis, ainsi que la gestion du joueur (déplacements, sauts, élimination des ennemis, récupération des gemmes, etc.), ainsi qu’un système de mort du personnage (contact avec un ennemi ou chute dans le vide).  
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/4f13dd0b-2cbb-40ad-9fb2-86533d237c0a" />
+
  
 Le jeu inclut également des animations pour le personnage, les sprites du joueur, des gemmes et des ennemis, ainsi que le décor du niveau et les différentes composantes telles que les plateformes.
 
