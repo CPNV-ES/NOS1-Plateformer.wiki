@@ -26,7 +26,7 @@ Le personnage peut se déplacer avec A ou ← pour aller à gauche, D ou → pou
 http://localhost:7379/GET/stats:Nomdujoueur
 
 * Mise en place d’un leaderboard des scores  
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/b740f6d6-760c-46cf-a68d-9b208339ae93" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/ae36fd49-0736-4a81-afca-5c05d4010d20" />
 
 Pour consulter les scores :  
 http://localhost:7379/ZRANGE/leaderboard/0/-1/WITHSCORES
@@ -35,7 +35,7 @@ Pour ajouter manuellement un score à des fins de test :
 http://localhost:7379/ZADD/leaderboard/"score"/"nom"
 
 Ajout d’un panneau pour informer le joueur que le niveau est terminé    
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/5196c70e-2131-411d-8e1a-ee65155d259e" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/6b975c92-68bb-4e40-8750-a4f3f7dd8c79" />
 
 
 
