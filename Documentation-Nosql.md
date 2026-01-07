@@ -19,14 +19,14 @@ Le personnage peut se déplacer avec A ou ← pour aller à gauche, D ou → pou
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/6610d7ca-6b38-43fe-9308-c2863a4707a2" />
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/1542d0e4-7605-4735-8bed-045ce4e48111" />
 
-* Mise en place d’un système de score.
-<img width="200" height="100" alt="image" src="https://github.com/user-attachments/assets/37dd0855-608b-4aa2-af22-d4f86dc9e8b7" />
+* Mise en place d’un système de score et d'un timer.
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/d4ef1865-788f-4ddb-9e6a-8b5e7d055972" />
 
 * Intégration d’une base de données Redis afin de sauvegarder les scores des joueurs à la fin d’un niveau.  
 http://localhost:7379/GET/stats:Nomdujoueur
 
 * Mise en place d’un leaderboard des scores  
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/c401d57e-c54c-40ce-a7f0-4f335d75cf16" />  
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/b740f6d6-760c-46cf-a68d-9b208339ae93" />
 
 Pour consulter les scores :  
 http://localhost:7379/ZRANGE/leaderboard/0/-1/WITHSCORES
@@ -34,10 +34,9 @@ http://localhost:7379/ZRANGE/leaderboard/0/-1/WITHSCORES
 Pour ajouter manuellement un score à des fins de test :  
 http://localhost:7379/ZADD/leaderboard/"score"/"nom"
 
+Ajout d’un panneau pour informer le joueur que le niveau est terminé    
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/5196c70e-2131-411d-8e1a-ee65155d259e" />
 
 
-## Reste à faire
-
-* Ajout d’un chronomètre pour le niveau.
 
 
